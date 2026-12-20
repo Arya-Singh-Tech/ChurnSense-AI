@@ -804,7 +804,7 @@ streamlit run app/app_standalone.py
 
 # Author
 
-**Rishabh Kumar Pandey**
+**Arya Singh**
 
 B.Tech Chemical Engineering  
 Motilal Nehru National Institute of Technology Allahabad
