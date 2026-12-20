@@ -2,7 +2,7 @@ import requests
 import streamlit as st
 
 # FastAPI backend URL
-API_URL = "https://churnsense-main-1.onrender.com/predict"
+API_URL = "https://churnsense-ai-1-lfd4.onrender.com/predict"
 
 st.set_page_config(
     page_title="Customer Churn Prediction",
