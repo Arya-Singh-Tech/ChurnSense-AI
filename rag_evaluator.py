@@ -1,6 +1,6 @@
 import os
 import time
-import pandas as p
+import pandas as pd
 from dotenv import load_dotenv
 from groq import Groq
 
